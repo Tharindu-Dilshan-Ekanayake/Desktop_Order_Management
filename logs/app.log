@@ -1,0 +1,44 @@
+2026-05-25 17:26:33,261 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:26:33,269 | ERROR | database.connection | Database operation failed
+Traceback (most recent call last):
+  File "C:\Users\LOQ\OneDrive\Desktop\asignment\database\connection.py", line 59, in cursor
+    yield cur
+  File "C:\Users\LOQ\OneDrive\Desktop\asignment\database\connection.py", line 87, in fetch_one
+    cur.execute(query, params)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\LOQ\OneDrive\Desktop\asignment\.venv\Lib\site-packages\psycopg2\extras.py", line 236, in execute
+    return super().execute(query, vars)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: relation "users" does not exist
+LINE 4:             FROM users
+                         ^
+
+2026-05-25 17:34:12,089 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:34:12,315 | INFO | database.connection | Executed SQL file: C:\Users\LOQ\OneDrive\Desktop\asignment\sql\schema.sql
+2026-05-25 17:34:12,366 | INFO | database.connection | Executed SQL file: C:\Users\LOQ\OneDrive\Desktop\asignment\sql\dummy_data.sql
+2026-05-25 17:49:55,448 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:52:21,593 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:52:34,831 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:53:47,259 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:53:57,320 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 17:55:10,110 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 18:00:04,964 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 18:01:03,558 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 18:07:15,070 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 18:49:34,861 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin
+2026-05-25 19:55:54,150 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin1
+2026-05-25 19:55:54,156 | ERROR | database.connection | Database operation failed
+Traceback (most recent call last):
+  File "C:\Users\LOQ\OneDrive\Desktop\asignment\database\connection.py", line 59, in cursor
+    yield cur
+  File "C:\Users\LOQ\OneDrive\Desktop\asignment\database\connection.py", line 87, in fetch_one
+    cur.execute(query, params)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\LOQ\OneDrive\Desktop\asignment\.venv\Lib\site-packages\psycopg2\extras.py", line 236, in execute
+    return super().execute(query, vars)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: relation "users" does not exist
+LINE 4:             FROM users
+                         ^
+
+2026-05-25 19:58:38,991 | INFO | database.connection | Connected to PostgreSQL database restaurant_admin1
